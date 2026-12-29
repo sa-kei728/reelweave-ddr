@@ -39,9 +39,14 @@ These ideas from the [plan](https://github.com/sa-kei728/reelweave-research/blob
 | The scenes to show matter in this order: intense movement, the moment that decides success, recovering from a failure, scores and records | Which scenes were used and which were dropped, and what in the recording (screen, sound, movement of the body) led to them | The order of the weights of events, and the kinds of signals to add |
 | Success stays open until the end, and the video ends right after it | Where in the recording the moment of success was set, and which cuts around it caused trouble | Whether the moment of success or failure becomes a signal, and whether it goes into the ranges that must not be cut |
 | Subtitles do not cover the feet or the arrows | Where there was no room for subtitles, and what is lost when the arrows, the feet or the whole body, or the judgments are covered | What goes into the areas to keep visible |
-| Terms are not used at all, instead of being explained | The terms left in the script, and the words that the voice misread | What goes into the list of terms |
+| Terms are used in their correct form, and only those that are hard to understand are explained or avoided (changed after the sample) | The terms left in the script, the words that the voice misread, and whether people who do not play understood them | What goes into the list of terms |
 | The number of steps in one second shows how hard it is | Whether it could be counted from the recording, and whether the viewers understood it | Whether the number of steps becomes a signal |
 | A cut on the beat sounds natural (not in the plan, a guess of this repository) | Whether the cuts in the middle of a song sounded wrong | Whether giving the beats becomes required |
+
+What the first sample (2026-12-30) showed:
+
+- The original guess, that terms are not used at all, did not hold. Calling the gauge 命 (life) felt more wrong than the term, so it went back to ゲージ (gauge). Only the person who asked for the video has seen it, and nobody who does not play.
+- The correct terms, their readings, and the wording to avoid are in [Terms of DDR](docs/terms.md).
 
 ## Not in scope
 
@@ -74,6 +79,7 @@ Instructions for coding agents are in [AGENTS.md](AGENTS.md).
 
 ## Documentation
 
+- [Terms of DDR](docs/terms.md)
 - [Development tools](docs/tools.md)
 - [Agent harness](docs/harness.md)
 - [Rules of development and maintenance](docs/rules.md)
