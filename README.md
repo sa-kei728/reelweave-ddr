@@ -12,7 +12,16 @@ The part for DDR. It gives the shared features the knowledge that belongs to vid
 ## Data passed on
 
 - **Takes:** the list of footage, and signals
-- **Gives:** sections of songs, beats, weights of events, readings of terms and song titles, areas to keep visible, and rules for cuts
+- **Gives:** signals, terms and readings, areas to keep visible, and instructions for cuts
+
+| Gives | What is in it |
+|---|---|
+| Signals | Sections of songs and beats, added as kinds of signals. The weight of an event is written into the "weight" of its signal |
+| Terms and readings | How a term or a song title is written and read, its kind, and a short explanation |
+| Areas to keep visible | The place on the screen, the section, and the reason |
+| Instructions for cuts | Ranges that must not be cut, ranges that may be skipped, and the reason |
+
+The names and the contents follow [the form of the data in reelweave-core](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) (in Japanese).
 
 ## Required (rough draft)
 
@@ -25,12 +34,16 @@ The part for DDR. It gives the shared features the knowledge that belongs to vid
 - Processing that other subjects can use too. That goes into the shared features.
 - Putting recordings, music, or images of games into the repository.
 
+## Decided
+
+- The viewers are people who do not play DDR ([D-2 of reelweave-research](https://github.com/sa-kei728/reelweave-research/blob/main/docs/decisions/D-2.md), in Japanese).
+- A song may be cut in the middle (the same decision).
+
 ## Not decided yet
 
 | To decide | How to decide it |
 |---|---|
-| The order of the weights of events | The research "Audience of DDR videos". Information on BEMANI is used too |
-| Whether a song may be cut in the middle | The owner of the repository decides |
+| The order of the weights of events | The order in the [plan](https://github.com/sa-kei728/reelweave-research/blob/main/plans/ddr.md) (in Japanese) is a guess, so it is tested with the sample made by hand |
 
 ## Rules to keep
 
