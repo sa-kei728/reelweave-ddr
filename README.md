@@ -14,14 +14,14 @@ The part for DDR. It gives the shared features the knowledge that belongs to vid
 - **Takes:** the list of footage, and signals
 - **Gives:** signals, terms and readings, areas to keep visible, and instructions for cuts
 
-| Gives | What is in it |
+| Gives | What this part puts in |
 |---|---|
-| Signals | Sections of songs and beats, added as kinds of signals. The weight of an event is written into the "weight" of its signal |
-| Terms and readings | How a term or a song title is written and read, its kind, and a short explanation |
-| Areas to keep visible | The place on the screen, the section, and the reason |
-| Instructions for cuts | Ranges that must not be cut, ranges that may be skipped, and the reason |
+| Signals | Sections of songs, beats, and the weight of events |
+| Terms and readings | Terms of DDR and song titles |
+| Areas to keep visible | Areas of a DDR screen that subtitles and effects must not cover |
+| Instructions for cuts | Ranges of a DDR video that must not be cut in the middle, and ranges that may be skipped |
 
-The names and the contents follow [the form of the data in reelweave-core](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) (in Japanese).
+The fields of each kind of data, and what they mean, follow [the form of the data in reelweave-core](https://github.com/sa-kei728/reelweave-core/blob/main/docs/data.md) (in Japanese). They are not repeated here.
 
 ## Required (rough draft)
 
